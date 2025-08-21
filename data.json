@@ -1,0 +1,802 @@
+[
+  {
+    "phrasal_verb": "ask out",
+    "turkish_meaning": "dışarı çıkma teklif etmek"
+  },
+  {
+    "phrasal_verb": "back down",
+    "turkish_meaning": "geri adım atmak"
+  },
+  {
+    "phrasal_verb": "back up",
+    "turkish_meaning": "yedeklemek; desteklemek"
+  },
+  {
+    "phrasal_verb": "be into",
+    "turkish_meaning": "ilgilenmek; bayılmak"
+  },
+  {
+    "phrasal_verb": "be over",
+    "turkish_meaning": "bitmek; sona ermek"
+  },
+  {
+    "phrasal_verb": "blow up",
+    "turkish_meaning": "patlamak; şişirmek"
+  },
+  {
+    "phrasal_verb": "break down",
+    "turkish_meaning": "bozulmak; duygusal çöküş yaşamak"
+  },
+  {
+    "phrasal_verb": "break in",
+    "turkish_meaning": "izinsiz girmek; yeni şeyi alıştırmak"
+  },
+  {
+    "phrasal_verb": "break into",
+    "turkish_meaning": "zorla girmek"
+  },
+  {
+    "phrasal_verb": "break out",
+    "turkish_meaning": "baş göstermek; kaçmak"
+  },
+  {
+    "phrasal_verb": "break off",
+    "turkish_meaning": "koparmak; (ilişki/konu) kesmek"
+  },
+  {
+    "phrasal_verb": "break up",
+    "turkish_meaning": "ayrılmak; parçalara ayırmak"
+  },
+  {
+    "phrasal_verb": "bring about",
+    "turkish_meaning": "neden olmak"
+  },
+  {
+    "phrasal_verb": "bring back",
+    "turkish_meaning": "geri getirmek; hatırlatmak"
+  },
+  {
+    "phrasal_verb": "bring up",
+    "turkish_meaning": "gündeme getirmek; büyütmek"
+  },
+  {
+    "phrasal_verb": "brush up (on)",
+    "turkish_meaning": "tazelemek (bilgi)"
+  },
+  {
+    "phrasal_verb": "bump into",
+    "turkish_meaning": "tesadüfen karşılaşmak"
+  },
+  {
+    "phrasal_verb": "burn out",
+    "turkish_meaning": "tükenmek; yanıp sönmek"
+  },
+  {
+    "phrasal_verb": "call back",
+    "turkish_meaning": "geri aramak"
+  },
+  {
+    "phrasal_verb": "call off",
+    "turkish_meaning": "iptal etmek"
+  },
+  {
+    "phrasal_verb": "call on",
+    "turkish_meaning": "ziyaret etmek; söz hakkı vermek"
+  },
+  {
+    "phrasal_verb": "calm down",
+    "turkish_meaning": "sakinleşmek"
+  },
+  {
+    "phrasal_verb": "carry on",
+    "turkish_meaning": "devam etmek"
+  },
+  {
+    "phrasal_verb": "carry out",
+    "turkish_meaning": "yürütmek, gerçekleştirmek"
+  },
+  {
+    "phrasal_verb": "catch on",
+    "turkish_meaning": "popüler olmak; anlamak"
+  },
+  {
+    "phrasal_verb": "catch up (with)",
+    "turkish_meaning": "yakalamak, yetişmek"
+  },
+  {
+    "phrasal_verb": "check in",
+    "turkish_meaning": "giriş yapmak (otel/havaalanı)"
+  },
+  {
+    "phrasal_verb": "check out",
+    "turkish_meaning": "çıkış yapmak; incelemek"
+  },
+  {
+    "phrasal_verb": "cheer up",
+    "turkish_meaning": "neşelenmek; neşelendirmek"
+  },
+  {
+    "phrasal_verb": "chip in",
+    "turkish_meaning": "katkıda bulunmak"
+  },
+  {
+    "phrasal_verb": "clean up",
+    "turkish_meaning": "temizlemek; toparlamak"
+  },
+  {
+    "phrasal_verb": "clear up",
+    "turkish_meaning": "açıklığa kavuşturmak; düzelmek (hava)"
+  },
+  {
+    "phrasal_verb": "come across",
+    "turkish_meaning": "tesadüfen bulmak"
+  },
+  {
+    "phrasal_verb": "come along",
+    "turkish_meaning": "eşlik etmek; ilerlemek"
+  },
+  {
+    "phrasal_verb": "come back",
+    "turkish_meaning": "geri dönmek"
+  },
+  {
+    "phrasal_verb": "come by",
+    "turkish_meaning": "elde etmek, edinmek"
+  },
+  {
+    "phrasal_verb": "come down",
+    "turkish_meaning": "düşmek (fiyat/yağmur)"
+  },
+  {
+    "phrasal_verb": "come in",
+    "turkish_meaning": "içeri girmek"
+  },
+  {
+    "phrasal_verb": "come off",
+    "turkish_meaning": "çıkmak (leke/parça); sonuçlanmak"
+  },
+  {
+    "phrasal_verb": "come on",
+    "turkish_meaning": "haydi; ortaya çıkmak"
+  },
+  {
+    "phrasal_verb": "come out",
+    "turkish_meaning": "yayınlanmak; ortaya çıkmak"
+  },
+  {
+    "phrasal_verb": "come over",
+    "turkish_meaning": "uğramak; etkisi olmak"
+  },
+  {
+    "phrasal_verb": "come up",
+    "turkish_meaning": "gündeme gelmek; yaklaşmak"
+  },
+  {
+    "phrasal_verb": "come up against",
+    "turkish_meaning": "karşı karşıya kalmak"
+  },
+  {
+    "phrasal_verb": "come up with",
+    "turkish_meaning": "ileri sürmek, bulmak"
+  },
+  {
+    "phrasal_verb": "count on",
+    "turkish_meaning": "güvenmek, bel bağlamak"
+  },
+  {
+    "phrasal_verb": "crack down (on)",
+    "turkish_meaning": "sert önlemler almak"
+  },
+  {
+    "phrasal_verb": "crop up",
+    "turkish_meaning": "ansızın ortaya çıkmak"
+  },
+  {
+    "phrasal_verb": "cut back (on)",
+    "turkish_meaning": "azaltmak"
+  },
+  {
+    "phrasal_verb": "cut down (on)",
+    "turkish_meaning": "kısmak"
+  },
+  {
+    "phrasal_verb": "cut off",
+    "turkish_meaning": "kesmek; bağlantıyı koparmak"
+  },
+  {
+    "phrasal_verb": "cut out",
+    "turkish_meaning": "bırakmak; kesip çıkarmak"
+  },
+  {
+    "phrasal_verb": "deal with",
+    "turkish_meaning": "ele almak, ilgilenmek"
+  },
+  {
+    "phrasal_verb": "depend on",
+    "turkish_meaning": "bağlı olmak, güvenmek"
+  },
+  {
+    "phrasal_verb": "die out",
+    "turkish_meaning": "tükenmek; nesli tükenmek"
+  },
+  {
+    "phrasal_verb": "do away with",
+    "turkish_meaning": "feshetmek; ortadan kaldırmak"
+  },
+  {
+    "phrasal_verb": "do over",
+    "turkish_meaning": "yeniden yapmak"
+  },
+  {
+    "phrasal_verb": "do without",
+    "turkish_meaning": "-siz idare etmek"
+  },
+  {
+    "phrasal_verb": "dress up",
+    "turkish_meaning": "şık giyinmek"
+  },
+  {
+    "phrasal_verb": "drop by",
+    "turkish_meaning": "uğramak"
+  },
+  {
+    "phrasal_verb": "drop off",
+    "turkish_meaning": "bırakmak; uyuya kalmak"
+  },
+  {
+    "phrasal_verb": "drop out (of)",
+    "turkish_meaning": "okulu bırakmak"
+  },
+  {
+    "phrasal_verb": "eat out",
+    "turkish_meaning": "dışarıda yemek"
+  },
+  {
+    "phrasal_verb": "end up",
+    "turkish_meaning": "sonuçlanmak; kendini ...de bulmak"
+  },
+  {
+    "phrasal_verb": "face up to",
+    "turkish_meaning": "yüzleşmek; kabullenmek"
+  },
+  {
+    "phrasal_verb": "fend off",
+    "turkish_meaning": "savmak; bertaraf etmek"
+  },
+  {
+    "phrasal_verb": "figure out",
+    "turkish_meaning": "çözmek, anlamak"
+  },
+  {
+    "phrasal_verb": "fill in",
+    "turkish_meaning": "form doldurmak"
+  },
+  {
+    "phrasal_verb": "fill out",
+    "turkish_meaning": "doldurmak (form)"
+  },
+  {
+    "phrasal_verb": "fill up",
+    "turkish_meaning": "tamamen doldurmak"
+  },
+  {
+    "phrasal_verb": "find out",
+    "turkish_meaning": "öğrenmek, keşfetmek"
+  },
+  {
+    "phrasal_verb": "focus on",
+    "turkish_meaning": "odaklanmak"
+  },
+  {
+    "phrasal_verb": "gear up (for)",
+    "turkish_meaning": "hazırlanmak"
+  },
+  {
+    "phrasal_verb": "get across",
+    "turkish_meaning": "anlatmak; karşıdan karşıya geçmek"
+  },
+  {
+    "phrasal_verb": "get ahead",
+    "turkish_meaning": "ilerlemek, başarılı olmak"
+  },
+  {
+    "phrasal_verb": "get along (with)",
+    "turkish_meaning": "iyi geçinmek"
+  },
+  {
+    "phrasal_verb": "get around",
+    "turkish_meaning": "dolaşmak; yayılmak (haber)"
+  },
+  {
+    "phrasal_verb": "get around to",
+    "turkish_meaning": "fırsat bulup yapmak"
+  },
+  {
+    "phrasal_verb": "get away",
+    "turkish_meaning": "kaçmak"
+  },
+  {
+    "phrasal_verb": "get away with",
+    "turkish_meaning": "cezasız kurtulmak"
+  },
+  {
+    "phrasal_verb": "get back",
+    "turkish_meaning": "geri dönmek"
+  },
+  {
+    "phrasal_verb": "get back at",
+    "turkish_meaning": "intikam almak"
+  },
+  {
+    "phrasal_verb": "get by",
+    "turkish_meaning": "geçinmek, idare etmek"
+  },
+  {
+    "phrasal_verb": "get carried away",
+    "turkish_meaning": "kendini kaptırmak"
+  },
+  {
+    "phrasal_verb": "get in",
+    "turkish_meaning": "girmek; varmak"
+  },
+  {
+    "phrasal_verb": "get into",
+    "turkish_meaning": "ilgi duymak; içine girmek"
+  },
+  {
+    "phrasal_verb": "get off",
+    "turkish_meaning": "inmek"
+  },
+  {
+    "phrasal_verb": "get on",
+    "turkish_meaning": "binmek; geçinmek"
+  },
+  {
+    "phrasal_verb": "get on with",
+    "turkish_meaning": "devam etmek; anlaşmak"
+  },
+  {
+    "phrasal_verb": "get out",
+    "turkish_meaning": "dışarı çıkmak; sızmak (haber)"
+  },
+  {
+    "phrasal_verb": "get over",
+    "turkish_meaning": "atlatmak"
+  },
+  {
+    "phrasal_verb": "get rid of",
+    "turkish_meaning": "kurtulmak, başından atmak"
+  },
+  {
+    "phrasal_verb": "get through",
+    "turkish_meaning": "üstesinden gelmek; telefonda ulaşmak"
+  },
+  {
+    "phrasal_verb": "get through with",
+    "turkish_meaning": "bitirmek; tamamlamak"
+  },
+  {
+    "phrasal_verb": "get together",
+    "turkish_meaning": "bir araya gelmek"
+  },
+  {
+    "phrasal_verb": "get up",
+    "turkish_meaning": "kalkmak"
+  },
+  {
+    "phrasal_verb": "give away",
+    "turkish_meaning": "bağışlamak; ele vermek"
+  },
+  {
+    "phrasal_verb": "give back",
+    "turkish_meaning": "geri vermek"
+  },
+  {
+    "phrasal_verb": "give in",
+    "turkish_meaning": "boyun eğmek; teslim olmak"
+  },
+  {
+    "phrasal_verb": "give up",
+    "turkish_meaning": "vazgeçmek"
+  },
+  {
+    "phrasal_verb": "gloss over",
+    "turkish_meaning": "üstünü örtmek"
+  },
+  {
+    "phrasal_verb": "go ahead",
+    "turkish_meaning": "devam etmek; başlamak"
+  },
+  {
+    "phrasal_verb": "go back",
+    "turkish_meaning": "geri dönmek"
+  },
+  {
+    "phrasal_verb": "go by",
+    "turkish_meaning": "geçip gitmek; …e göre hareket etmek"
+  },
+  {
+    "phrasal_verb": "go down",
+    "turkish_meaning": "inmek; azalmak"
+  },
+  {
+    "phrasal_verb": "go off",
+    "turkish_meaning": "patlamak; bozulmak (yemek)"
+  },
+  {
+    "phrasal_verb": "go on",
+    "turkish_meaning": "devam etmek; olmak"
+  },
+  {
+    "phrasal_verb": "go out",
+    "turkish_meaning": "dışarı çıkmak; sönmek (ışık)"
+  },
+  {
+    "phrasal_verb": "go over",
+    "turkish_meaning": "gözden geçirmek"
+  },
+  {
+    "phrasal_verb": "go through",
+    "turkish_meaning": "yaşamak; gözden geçirmek"
+  },
+  {
+    "phrasal_verb": "go through with",
+    "turkish_meaning": "sonuna kadar gitmek; yapmak"
+  },
+  {
+    "phrasal_verb": "grow up",
+    "turkish_meaning": "büyümek"
+  },
+  {
+    "phrasal_verb": "hand in",
+    "turkish_meaning": "teslim etmek"
+  },
+  {
+    "phrasal_verb": "hand out",
+    "turkish_meaning": "dağıtmak"
+  },
+  {
+    "phrasal_verb": "hand over",
+    "turkish_meaning": "devretmek; teslim etmek"
+  },
+  {
+    "phrasal_verb": "hang out",
+    "turkish_meaning": "takılmak"
+  },
+  {
+    "phrasal_verb": "hang on",
+    "turkish_meaning": "beklemek; sıkı tutmak"
+  },
+  {
+    "phrasal_verb": "hang up",
+    "turkish_meaning": "telefonu kapatmak"
+  },
+  {
+    "phrasal_verb": "head back",
+    "turkish_meaning": "geri dönmek"
+  },
+  {
+    "phrasal_verb": "head for",
+    "turkish_meaning": "-e doğru yönelmek"
+  },
+  {
+    "phrasal_verb": "head off",
+    "turkish_meaning": "önlemek; yola çıkmak"
+  },
+  {
+    "phrasal_verb": "hear about",
+    "turkish_meaning": "hakkında duymak"
+  },
+  {
+    "phrasal_verb": "hold back",
+    "turkish_meaning": "geri tutmak; saklamak"
+  },
+  {
+    "phrasal_verb": "hold off",
+    "turkish_meaning": "ertelemek; uzak tutmak"
+  },
+  {
+    "phrasal_verb": "hold on",
+    "turkish_meaning": "beklemek; dayanmak"
+  },
+  {
+    "phrasal_verb": "hold up",
+    "turkish_meaning": "geciktirmek; soymak"
+  },
+  {
+    "phrasal_verb": "hurry up",
+    "turkish_meaning": "acele etmek"
+  },
+  {
+    "phrasal_verb": "iron out",
+    "turkish_meaning": "çözmek; pürüzleri gidermek"
+  },
+  {
+    "phrasal_verb": "keep at",
+    "turkish_meaning": "sürdürmek, azimle yapmak"
+  },
+  {
+    "phrasal_verb": "keep away (from)",
+    "turkish_meaning": "uzak durmak"
+  },
+  {
+    "phrasal_verb": "keep on",
+    "turkish_meaning": "yapmayı sürdürmek"
+  },
+  {
+    "phrasal_verb": "keep up (with)",
+    "turkish_meaning": "ayak uydurmak"
+  },
+  {
+    "phrasal_verb": "kick off",
+    "turkish_meaning": "başlatmak; başlama vuruşu yapmak"
+  },
+  {
+    "phrasal_verb": "knock down",
+    "turkish_meaning": "yıkmak; yere sermek"
+  },
+  {
+    "phrasal_verb": "knock out",
+    "turkish_meaning": "nakavt etmek; bayıltmak"
+  },
+  {
+    "phrasal_verb": "lay off",
+    "turkish_meaning": "işten çıkarmak"
+  },
+  {
+    "phrasal_verb": "lead to",
+    "turkish_meaning": "yol açmak"
+  },
+  {
+    "phrasal_verb": "leave out",
+    "turkish_meaning": "dışarıda bırakmak"
+  },
+  {
+    "phrasal_verb": "let down",
+    "turkish_meaning": "hayal kırıklığına uğratmak"
+  },
+  {
+    "phrasal_verb": "let in",
+    "turkish_meaning": "içeri almak"
+  },
+  {
+    "phrasal_verb": "let off",
+    "turkish_meaning": "cezasız bırakmak; patlatmak"
+  },
+  {
+    "phrasal_verb": "line up",
+    "turkish_meaning": "sıraya dizmek"
+  },
+  {
+    "phrasal_verb": "line up with",
+    "turkish_meaning": "uyumlu olmak"
+  },
+  {
+    "phrasal_verb": "live up to",
+    "turkish_meaning": "beklentileri karşılamak"
+  },
+  {
+    "phrasal_verb": "look after",
+    "turkish_meaning": "bakmak, ilgilenmek"
+  },
+  {
+    "phrasal_verb": "look around",
+    "turkish_meaning": "etrafına bakınmak"
+  },
+  {
+    "phrasal_verb": "look back (on)",
+    "turkish_meaning": "geçmişe dönüp bakmak"
+  },
+  {
+    "phrasal_verb": "look down on",
+    "turkish_meaning": "küçümsemek"
+  },
+  {
+    "phrasal_verb": "look for",
+    "turkish_meaning": "aramak"
+  },
+  {
+    "phrasal_verb": "look forward to",
+    "turkish_meaning": "dört gözle beklemek"
+  },
+  {
+    "phrasal_verb": "look in on",
+    "turkish_meaning": "uğrayıp kontrol etmek"
+  },
+  {
+    "phrasal_verb": "look into",
+    "turkish_meaning": "araştırmak"
+  },
+  {
+    "phrasal_verb": "look out",
+    "turkish_meaning": "dikkat etmek"
+  },
+  {
+    "phrasal_verb": "look out for",
+    "turkish_meaning": "gözetmek; kollamak"
+  },
+  {
+    "phrasal_verb": "look over",
+    "turkish_meaning": "gözden geçirmek"
+  },
+  {
+    "phrasal_verb": "look up",
+    "turkish_meaning": "sözlükte aramak; iyileşmek"
+  },
+  {
+    "phrasal_verb": "look up to",
+    "turkish_meaning": "saygı duymak"
+  },
+  {
+    "phrasal_verb": "make do (with)",
+    "turkish_meaning": "idare etmek; eldekiyle yetinmek"
+  },
+  {
+    "phrasal_verb": "make for",
+    "turkish_meaning": "-e doğru gitmek; yol açmak"
+  },
+  {
+    "phrasal_verb": "make out",
+    "turkish_meaning": "fark etmek; anlamak"
+  },
+  {
+    "phrasal_verb": "make out to be",
+    "turkish_meaning": "gibi göstermek"
+  },
+  {
+    "phrasal_verb": "make up",
+    "turkish_meaning": "uydurmak; barışmak; telafi etmek"
+  },
+  {
+    "phrasal_verb": "make up for",
+    "turkish_meaning": "telafi etmek"
+  },
+  {
+    "phrasal_verb": "mess up",
+    "turkish_meaning": "berbat etmek"
+  },
+  {
+    "phrasal_verb": "mix up",
+    "turkish_meaning": "karıştırmak"
+  },
+  {
+    "phrasal_verb": "move in",
+    "turkish_meaning": "taşınmak (içeri)"
+  },
+  {
+    "phrasal_verb": "move on",
+    "turkish_meaning": "devam etmek"
+  },
+  {
+    "phrasal_verb": "move out",
+    "turkish_meaning": "taşınmak (dışarı)"
+  },
+  {
+    "phrasal_verb": "note down",
+    "turkish_meaning": "not almak"
+  },
+  {
+    "phrasal_verb": "pack up",
+    "turkish_meaning": "toparlanmak; paketlemek"
+  },
+  {
+    "phrasal_verb": "pass away",
+    "turkish_meaning": "vefat etmek"
+  },
+  {
+    "phrasal_verb": "pass by",
+    "turkish_meaning": "yanından geçmek"
+  },
+  {
+    "phrasal_verb": "pass on",
+    "turkish_meaning": "devretmek; iletmek"
+  },
+  {
+    "phrasal_verb": "pass out",
+    "turkish_meaning": "bayılmak"
+  },
+  {
+    "phrasal_verb": "pass up",
+    "turkish_meaning": "fırsatı kaçırmak"
+  },
+  {
+    "phrasal_verb": "pay back",
+    "turkish_meaning": "geri ödemek"
+  },
+  {
+    "phrasal_verb": "pay off",
+    "turkish_meaning": "karşılığını vermek; borcu bitirmek"
+  },
+  {
+    "phrasal_verb": "phase in",
+    "turkish_meaning": "kademeli olarak uygulamak"
+  },
+  {
+    "phrasal_verb": "phase out",
+    "turkish_meaning": "kademeli olarak kaldırmak"
+  },
+  {
+    "phrasal_verb": "pick apart",
+    "turkish_meaning": "didik didik etmek"
+  },
+  {
+    "phrasal_verb": "pick on",
+    "turkish_meaning": "takılmak; sataşmak"
+  },
+  {
+    "phrasal_verb": "pick out",
+    "turkish_meaning": "seçmek"
+  },
+  {
+    "phrasal_verb": "pick up",
+    "turkish_meaning": "almak; toparlamak; kapmak (hastalık)"
+  },
+  {
+    "phrasal_verb": "play along",
+    "turkish_meaning": "oyuna gelmek; uyum sağlamak"
+  },
+  {
+    "phrasal_verb": "point out",
+    "turkish_meaning": "işaret etmek; belirtmek"
+  },
+  {
+    "phrasal_verb": "pull off",
+    "turkish_meaning": "başarmak; kenara çekmek"
+  },
+  {
+    "phrasal_verb": "pull over",
+    "turkish_meaning": "kenara çekmek (araç)"
+  },
+  {
+    "phrasal_verb": "pull through",
+    "turkish_meaning": "atlatmak; iyileşmek"
+  },
+  {
+    "phrasal_verb": "put aside",
+    "turkish_meaning": "bir kenara koymak; biriktirmek"
+  },
+  {
+    "phrasal_verb": "put away",
+    "turkish_meaning": "yerine koymak"
+  },
+  {
+    "phrasal_verb": "put back",
+    "turkish_meaning": "geri koymak; ertelemek"
+  },
+  {
+    "phrasal_verb": "put down",
+    "turkish_meaning": "yerine koymak; aşağılamak"
+  },
+  {
+    "phrasal_verb": "put forward",
+    "turkish_meaning": "ileri sürmek"
+  },
+  {
+    "phrasal_verb": "put off",
+    "turkish_meaning": "ertelemek; soğutmak"
+  },
+  {
+    "phrasal_verb": "put on",
+    "turkish_meaning": "giymek; (kilo) almak"
+  },
+  {
+    "phrasal_verb": "put out",
+    "turkish_meaning": "söndürmek; zahmete sokmak"
+  },
+  {
+    "phrasal_verb": "put through",
+    "turkish_meaning": "bağlamak (telefon); başarmak"
+  },
+  {
+    "phrasal_verb": "put together",
+    "turkish_meaning": "bir araya getirmek"
+  },
+  {
+    "phrasal_verb": "put up",
+    "turkish_meaning": "misafir etmek; yükseltmek"
+  },
+  {
+    "phrasal_verb": "put up (with)",
+    "turkish_meaning": "katlanmak"
+  }
+]

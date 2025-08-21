@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Phrasal Verb Quiz</title>
+  <style>
+    :root {
+      --bg: #0b1720;
+      --card: #0f2430;
+      --accent: #14b8a6;
+      --accent-2: #0891b2;
+      --text: #e8f0f7;
+      --muted: #89a3b4;
+      --danger: #ef4444;
+      --ok: #22c55e;
+      --shadow: 0 8px 24px rgba(0,0,0,.35);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 70% -10%, #123246 0%, #0b1720 60%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .app { width: 100%; max-width: 940px; display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 900px) {
+      .top { display: grid; grid-template-columns: 1.5fr .9fr; gap: 14px; }
+    }
+    .bubble {
+      background: linear-gradient(180deg, rgba(20,40,52,.85), rgba(13,29,38,.85));
+      border: 1px solid rgba(255,255,255,.06);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+    }
+    .title { font-weight: 700; font-size: 18px; letter-spacing: .2px; display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .title .chip { background: rgba(20,184,166,.16); color: #a7fff3; border: 1px solid rgba(20,184,166,.35); padding: 2px 8px; border-radius: 999px; font-size: 12px; }
+    .question-text { font-size: 16px; line-height: 1.5; margin-top: 6px; word-break: break-word; }
+    .options { display: grid; gap: 10px; margin-top: 6px; }
+    .btn {
+      width: 100%; border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 14px 14px;
+      background: linear-gradient(180deg, rgba(31,41,55,.7), rgba(15,24,36,.7)); color: var(--text); font-size: 16px; text-align: left;
+      box-shadow: var(--shadow); transition: transform .08s ease, border-color .2s ease, background .2s ease; -webkit-tap-highlight-color: transparent;
+    }
+    .btn:active { transform: scale(.99); } .btn[disabled] { opacity: .6; }
+    .btn.ok { border-color: rgba(34,197,94,.6); background: linear-gradient(180deg, rgba(20,83,45,.7), rgba(16,66,36,.7)); }
+    .btn.err { border-color: rgba(239,68,68,.6); background: linear-gradient(180deg, rgba(75,17,21,.7), rgba(58,12,16,.7)); }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+    .row .btn-ghost { flex: 1 1 160px; text-align: center; background: transparent; border: 1px dashed rgba(255,255,255,.16); color: var(--text); padding: 12px 14px; border-radius: 12px; }
+    .meta { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; margin-top: 10px; }
+    .kpi { background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.06); padding: 10px 12px; border-radius: 12px; text-align: center; }
+    .kpi .label { font-size: 12px; color: var(--muted) } .kpi .value { font-size: 18px; font-weight: 700; }
+    .status { margin-top: 10px; font-weight: 600; } .status.ok { color: var(--ok) } .status.err { color: var(--danger) }
+    .small { font-size: 12px; color: var(--muted); }
+    .footer-note { margin-top: 10px; font-size: 12px; color: var(--muted) }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <div class="top">
+      <div class="bubble" id="qBubble">
+        <div class="title">
+          <span>📝 Soru</span>
+          <span class="chip" id="chipQuestion">0 / 10</span>
+        </div>
+        <div class="question-text" id="questionText">Veri yükleniyor…</div>
+        <div class="options" id="options"></div>
+        <div class="row"><button class="btn-ghost" id="btnNext" disabled>OK →</button></div>
+      </div>
+      <div class="bubble" id="infoBubble">
+        <div class="title">
+          <span>📊 Bilgi</span>
+          <span class="chip" id="chipTime">15 sn</span>
+        </div>
+        <div class="meta">
+          <div class="kpi"><div class="label">Skor</div><div class="value" id="kpiScore">0</div></div>
+          <div class="kpi"><div class="label">Süre</div><div class="value" id="kpiTime">15</div></div>
+        </div>
+        <div class="status" id="status"></div>
+        <div class="small" id="correct"></div>
+        <div class="row">
+          <button class="btn-ghost" id="btnRestart">↻ Yeniden Başlat</button>
+          <button class="btn-ghost" id="btnStart">Başlat</button>
+        </div>
+        <div class="footer-note">Toplam 10 soru, her soru için 15 saniye. Veri: <span id="datasetSize">0</span> madde.</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MAX_Q = 10;
+    const SECS = 15;
+    let DATA = [];
+    let qQueue = [];
+    let score = 0, qNum = 0, timer = null, timeLeft = SECS;
+    let currentIndex = -1, currentOptions = [], answered = false;
+
+    const qText = document.getElementById('questionText');
+    const optionsEl = document.getElementById('options');
+    const chipQ = document.getElementById('chipQuestion');
+    const chipTime = document.getElementById('chipTime');
+    const kpiScore = document.getElementById('kpiScore');
+    const kpiTime = document.getElementById('kpiTime');
+    const statusEl = document.getElementById('status');
+    const correctEl = document.getElementById('correct');
+    const btnNext = document.getElementById('btnNext');
+    const btnStart = document.getElementById('btnStart');
+    const btnRestart = document.getElementById('btnRestart');
+    const datasetSize = document.getElementById('datasetSize');
+
+    btnStart.addEventListener('click', start);
+    btnRestart.addEventListener('click', restart);
+    btnNext.addEventListener('click', nextQuestion);
+
+    fetch('data.json')
+      .then(r => r.json())
+      .then(arr => {
+        DATA = arr.filter(x => x.phrasal_verb && x.turkish_meaning);
+        datasetSize.textContent = DATA.length;
+        qText.textContent = 'Hazır mısın? Başlamak için aşağıdan Başlat’a dokun.';
+      })
+      .catch(() => {
+        qText.textContent = 'Veri yüklenemedi. Lütfen sayfayı yenile.';
+      });
+
+    function start(){ restart(); }
+
+    function restart(){
+      stopTimer();
+      score = 0; qNum = 0; timeLeft = SECS;
+      kpiScore.textContent = score; statusEl.textContent = ''; statusEl.className = 'status'; correctEl.textContent = '';
+      btnNext.disabled = true; answered = false;
+      buildQueue(); // 10 benzersiz soru seç
+      nextQuestion();
+    }
+
+    function buildQueue(){
+      if (!DATA.length){ qQueue = []; return; }
+      const usedKey = 'pvq_used';
+      let used = [];
+      try { used = JSON.parse(localStorage.getItem(usedKey) || '[]'); } catch(e){ used = []; }
+      // Kalan adaylar
+      const allIdx = [...Array(DATA.length).keys()];
+      const remaining = allIdx.filter(i => !used.includes(i));
+      let pool = remaining;
+      if (pool.length < MAX_Q){ // tüm veri tüketildiyse sıfırla
+        used = [];
+        pool = allIdx;
+      }
+      // rastgele 10 örnek
+      shuffle(pool);
+      qQueue = pool.slice(0, MAX_Q);
+      // used'e ekle ve sakla
+      const newUsed = [...new Set(used.concat(qQueue))];
+      localStorage.setItem(usedKey, JSON.stringify(newUsed));
+    }
+
+    function nextQuestion(){
+      stopTimer();
+      if (qNum >= MAX_Q){ return finish(); }
+      if (!qQueue.length){ qText.textContent='Veri yok.'; return; }
+      const idx = qQueue[qNum]; // sıradaki benzersiz indeks
+      currentIndex = idx;
+      qNum++; chipQ.textContent = qNum + ' / ' + MAX_Q; kpiScore.textContent = score;
+      statusEl.textContent = ''; statusEl.className = 'status'; correctEl.textContent = ''; btnNext.disabled = true; answered = false;
+
+      const en = DATA[currentIndex].phrasal_verb;
+      qText.innerHTML = 'Phrasal Verb: <b>' + escapeHTML(en) + '</b><br><span class="small">(Türkçe anlamını seçiniz)</span>';
+
+      // 4 yanlışı rastgele seç (doğru dışı)
+      const others = [...Array(DATA.length).keys()].filter(i => i !== currentIndex);
+      shuffle(others);
+      currentOptions = [currentIndex, ...others.slice(0,4)];
+      shuffle(currentOptions);
+      renderOptions();
+
+      timeLeft = SECS; kpiTime.textContent = timeLeft; chipTime.textContent = timeLeft + ' sn';
+      timer = setInterval(() => {
+        timeLeft--; kpiTime.textContent = timeLeft; chipTime.textContent = timeLeft + ' sn';
+        if (timeLeft <= 0){ stopTimer(); reveal(false, true); }
+      }, 1000);
+    }
+
+    function renderOptions(){
+      optionsEl.innerHTML = '';
+      currentOptions.forEach((idx, i) => {
+        const btn = document.createElement('button'); btn.className = 'btn';
+        btn.innerHTML = (i+1) + ') ' + escapeHTML(DATA[idx].turkish_meaning);
+        btn.addEventListener('click', () => onAnswer(i)); optionsEl.appendChild(btn);
+      });
+    }
+
+    function onAnswer(slot){
+      if (answered) return; stopTimer();
+      const isCorrect = (currentOptions[slot] === currentIndex); reveal(isCorrect, false, slot);
+    }
+
+    function reveal(ok, timeout=false, chosenSlot=null){
+      answered = true; const children = [...optionsEl.children];
+      children.forEach((btn, i) => { btn.disabled = true;
+        if (currentOptions[i] === currentIndex) btn.classList.add('ok');
+        if (chosenSlot === i && currentOptions[i] !== currentIndex) btn.classList.add('err');
+      });
+      if (ok){ score++; kpiScore.textContent = score; statusEl.textContent = 'Doğru!'; statusEl.className = 'status ok'; correctEl.textContent=''; }
+      else { statusEl.textContent = timeout ? 'Süre doldu!' : 'Yanlış!'; statusEl.className = 'status err'; correctEl.textContent = 'Doğru cevap: ' + DATA[currentIndex].turkish_meaning; }
+      btnNext.disabled = false; btnNext.textContent = (qNum >= MAX_Q) ? 'Bitir' : 'OK →';
+    }
+
+    function finish(){
+      qText.innerHTML = '<b>Quiz bitti!</b>'; optionsEl.innerHTML = ''; statusEl.textContent = 'Skor: ' + score + ' / ' + MAX_Q; statusEl.className = 'status'; correctEl.textContent = ''; btnNext.disabled = true;
+    }
+
+    function stopTimer(){ if (timer) clearInterval(timer); timer = null; }
+    function escapeHTML(s){ return s.replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m])); }
+    function shuffle(a){ for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+    if ('serviceWorker' in navigator){ window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(()=>{}); }); }
+  </script>
+</body>
+</html>

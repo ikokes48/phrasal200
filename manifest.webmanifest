@@ -1,0 +1,9 @@
+{
+  "name": "Phrasal Verb Quiz",
+  "short_name": "Phrasal Quiz",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1720",
+  "theme_color": "#0f766e",
+  "description": "200 phrasal verb ile 10 soruluk, 15 saniyelik şıklı quiz — mobil uyumlu."
+}
